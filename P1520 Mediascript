@@ -1,0 +1,78 @@
+{mediascriptmaybeurl:
+load {iv} i
+get i width w
+get i height h
+snip i {get:start} {get:time_difference}
+copy i i2
+copy i2 i3
+multipitch i2 1
+hueshifthsl i2 60
+multipitch i3 -2
+hueshifthsl i3 180
+mirrorright i3
+tvsimulator i3 0.750
+copy i2 i4
+snip i4 0 {get:duration}/8
+copy i4 i5
+multipitch i5 7
+flop i5
+invert i5
+concat i4 i5
+copy i4 i6
+concat i4 i6
+copy i2 i7
+multipitch i7 2
+hueshifthsl i7 60
+snip i7 0 {get:duration}/16
+copy i7 i8
+multipitch i8 7
+flop i8
+invert i8
+concat i7 i8
+copy i7 i9
+flip i9
+flop i9
+concat i7 i9
+copy i7 i10
+concat i7 i10
+copy i i11
+snip i11 0 {get:duration}/2
+multipitch i11 -13.480,-6.480,0.520,7.520,14.520
+invert i11
+hueshifthsl i11 180
+copy i i12
+snip i12 0 {get:duration}/2
+multipitch i12 0.520,7.520,14.520,21.520,28.520
+hueshifthsl i12 180
+concat i11 i12
+copy i11 i13
+multipitch i13 2
+flop i13
+hueshifthsl i13 30
+copy i11 i14
+multipitch i14 1
+hueshifthsl i14 60
+copy i11 i15
+multipitch i15 3
+hueshifthsl i15 -120
+swaprgba i15 bgra
+flop i15
+resize i15 512 512
+rotate i15 -90
+distort i15 arc 30 90
+contain i15 640 512
+distort i15 bilinear_forward 88 70 -116 -74 60 303 -48 395 550 30 642 -24 553 382 642 368
+resize i15 w h
+flop i15
+copy i11 i16
+multipitch i16 -2
+hueshifthsl i16 180
+mirrorright i16
+tvsimulator i16 0.750
+copy i11 i17
+copy i14 i18
+copy i15 i19
+concatmultiple i i2 i3 i4 i7 i11 i13 i14 i15 i16
+concatmultiple i i17 i18 i19
+render i default p1520
+}
