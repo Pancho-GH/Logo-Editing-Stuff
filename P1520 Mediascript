@@ -1,3 +1,6 @@
+{set:start|{or:{arg:0}|0}} {set:duration|{or:{arg:1}|1.2}} {set:time_difference|{math:{get:start}+{get:duration}}}
+The creator of the OG tag mentioned that they will never make a MediaScript version of their tag, so I decided to make one.
+ 
 {mediascriptmaybeurl:
 load {iv} i
 get i width w
