@@ -49,6 +49,7 @@ multipitch i12 0.520,7.520,14.520,21.520,28.520
 hueshifthsl i12 180
 concat i11 i12
 copy i11 i13
+multipitch i13 2
 hueshifthsl i13 180
 contain i13 w w
 zoom i13 1/1.5
