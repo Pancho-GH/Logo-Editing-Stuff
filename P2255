@@ -52,7 +52,7 @@ copy i11 i13
 get i13 width w
 get i13 height h
 hueshifthsv i13 180
-contain i13 i13w mh*1.5
+contain i13 mh*1.5
 zoom i13 6/10
 swirl i13 180
 zoom i13 10/6
