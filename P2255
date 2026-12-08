@@ -50,10 +50,10 @@ hueshifthsl i12 180
 concat i11 i12
 copy i11 i13
 hueshifthsl i13 180
-contain i13 0w 0w
+contain i13 w w
 zoom i13 1/1.5
 swirl i13 225
-cover i13 0w 0h
+cover i13 w h
 zoom i13 1.5
 woow i13
 copy i11 i14
