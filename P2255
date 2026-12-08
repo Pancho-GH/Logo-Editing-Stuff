@@ -49,16 +49,13 @@ multipitch i12 0.520,7.520,14.520,21.520,28.520
 hueshifthsl i12 180
 concat i11 i12
 copy i11 i13
-get i13 width w
-get i13 height h
-hueshifthsv i13 180
-contain i13 mh*1.5
-zoom i13 6/10
-swirl i13 180
-zoom i13 10/6
+hueshifthsl i13 180
+contain i13 0w 0w
+zoom i13 1/1.5
+swirl i13 225
+cover i13 0w 0h
+zoom i13 1.5
 woow i13
-crop i13 w h (mw-w)/2 (mh-h)/2
-multipitch i13 2
 copy i11 i14
 multipitch i14 1
 haah i14
@@ -71,7 +68,7 @@ flop i15
 copy i11 i16
 multipitch i16 -2
 hueshifthsl i16 60
-mirrorbottom i16
+woow i16
 copy i11 i17
 copy i14 i18
 copy i15 i19
