@@ -63,7 +63,7 @@ hueshiftrgb i14 20 -20 -20
 hueshifthsv i14 180 50
 copy i11 i15
 multipitch i15 3
-hueshifthsl i15 rgb(7,34,125) rgb(165,124,46) rgb(16,125,94)
+hueshifthsl i15 #07227d #a57c2d #107d5e
 flop i15
 copy i11 i16
 multipitch i16 -2
