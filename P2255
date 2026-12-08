@@ -61,24 +61,17 @@ crop i13 w h (mw-w)/2 (mh-h)/2
 multipitch i13 2
 copy i11 i14
 multipitch i14 1
-hueshifthsl i14 60
+haah i14
+hueshiftrgb i14 20 -20 -20
+hueshifthsv i14 180 50
 copy i11 i15
 multipitch i15 3
-hueshifthsl i15 -120
-swaprgba i15 bgra
-flop i15
-resize i15 512 512
-rotate i15 -90
-distort i15 arc 30 90
-contain i15 640 512
-distort i15 bilinear_forward 88 70 -116 -74 60 303 -48 395 550 30 642 -24 553 382 642 368
-resize i15 w h
+hueshifthsl i15 rgb(7,34,125) rgb(165,124,46) rgb(16,125,94)
 flop i15
 copy i11 i16
 multipitch i16 -2
-hueshifthsl i16 180
-mirrorright i16
-tvsimulator i16 0.750
+hueshifthsl i16 60
+mirrorbottom i16
 copy i11 i17
 copy i14 i18
 copy i15 i19
